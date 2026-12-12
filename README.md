@@ -8,6 +8,7 @@ To design and model a Flanged Coupling using Autodesk Fusion 360 and study its c
 Name : THULASI J
 
 Reg No: 212224250020
+
 **2. SOFTWARE REQUIRED:**
 
 - Autodesk Fusion 360
