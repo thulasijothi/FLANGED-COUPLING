@@ -76,4 +76,4 @@ The flanged coupling works by connecting two shafts through two flanges. The fla
 **9. RESULT:**
 
 Thus, the Flanged Coupling was successfully designed and modelled using Autodesk Fusion 360. The individual components were created and assembled to form a complete Flanged Coupling.
-![Uploading image.png…]()
+<img width="1918" height="925" alt="image" src="https://github.com/user-attachments/assets/dfdb70bd-126e-43e0-9ab9-0c9f4961b68e" />
